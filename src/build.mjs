@@ -361,6 +361,8 @@ const WEEK_PREFIX = /^\s*(?:\d+\s*(?:주차|회차)|week\s*\d+\s*[:.\-–—]?|s
 function build() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
+  // 교재별 내려받기 파일(PDF 등): books/<교재>/files → <교재>/files
+  if (BOOK && fs.existsSync(path.join(BOOK_ROOT, "files"))) fs.cpSync(path.join(BOOK_ROOT, "files"), path.join(OUT, "files"), { recursive: true });
   const report = [];
 
   for (const L of config.languages) {

@@ -1,5 +1,5 @@
-```{tip} 辅助幻灯片
-与教材配套的中韩对照辅助幻灯片见[打开辅助幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。各次课单元开头均有直达该次课的链接。
+```{tip} 辅助幻灯片（PDF）
+与教材配套的中韩对照辅助幻灯片可下载[辅助幻灯片全集 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。各次课单元开头均有仅含该次课内容的 PDF 链接。
 ```
 
 ## 教材使用方法

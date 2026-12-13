@@ -3,8 +3,8 @@ description: 마케팅을 고객가치의 창출·전달·교환 과정으로 �
 ---
 # 1회차 뷰티 마케팅의 본질과 중국 시장 지형
 
-```{tip} 부교재 슬라이드
-이 회차의 부교재 슬라이드(한중 병기)는 [1회차 슬라이드 열기](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-3)에서 볼 수 있다. 전체 덱은 [부교재 슬라이드 전체](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)에 있다.
+```{tip} 부교재 슬라이드 (PDF)
+이 회차의 부교재 슬라이드(한중 병기)는 [1회차 슬라이드 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session01.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
 ```
 
 ## 핵심 개념
