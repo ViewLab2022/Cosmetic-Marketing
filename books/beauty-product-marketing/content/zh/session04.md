@@ -3,6 +3,10 @@ description: 将购买决策过程与「种草—拔草」路径联系起来理�
 ---
 # 第 4 次课 中国美妆消费者
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 4 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-88)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 购买决策过程

@@ -3,6 +3,10 @@ description: 比较一手和二手资料的优缺点，设计并发放符合研�
 ---
 # 第 5 次课 市场调研方法与中期简报
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 5 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-114)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 一手资料与二手资料

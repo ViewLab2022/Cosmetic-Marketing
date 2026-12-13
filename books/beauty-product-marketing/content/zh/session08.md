@@ -3,6 +3,10 @@ description: 实测各平台的价格与促销结构，评估直播电商在全�
 ---
 # 第 8 次课 价格与渠道
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 8 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-299)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 定价策略与参考价格

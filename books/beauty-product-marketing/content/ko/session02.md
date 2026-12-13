@@ -3,6 +3,10 @@ description: PEST 분석으로 중국 뷰티시장의 거시환경을 정리하�
 ---
 # 2회차 거시환경과 규제
 
+```{tip} 부교재 슬라이드
+이 회차의 부교재 슬라이드(한중 병기)는 [2회차 슬라이드 열기](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-41)에서 볼 수 있다. 전체 덱은 [부교재 슬라이드 전체](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)에 있다.
+```
+
 ## 핵심 개념
 
 ### (1) PEST 분석

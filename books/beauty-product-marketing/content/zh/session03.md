@@ -3,6 +3,10 @@ description: 用五力模型评估负责品类的竞争强度，并将竞争品�
 ---
 # 第 3 次课 行业与竞争
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 3 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-57)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 五力模型

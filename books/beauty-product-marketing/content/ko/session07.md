@@ -3,6 +3,10 @@ description: 제품 수준과 고객기반 브랜드 자산(CBBE) 모형으로 �
 ---
 # 7회차 제품과 브랜드
 
+```{tip} 부교재 슬라이드
+이 회차의 부교재 슬라이드(한중 병기)는 [7회차 슬라이드 열기](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-198)에서 볼 수 있다. 전체 덱은 [부교재 슬라이드 전체](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)에 있다.
+```
+
 ## 핵심 개념
 
 ### (1) 제품 수준

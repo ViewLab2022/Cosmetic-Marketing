@@ -3,6 +3,10 @@ description: 用PEST分析梳理中国美妆市场的宏观环境，理解功效
 ---
 # 第 2 次课 宏观环境与法规
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 2 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-41)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) PEST分析

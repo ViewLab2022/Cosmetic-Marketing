@@ -3,6 +3,10 @@ description: 从IMC视角设计KOL、KOC和品牌账号的角色，策划包含�
 ---
 # 第 9 次课 整合营销传播
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 9 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-314)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 整合营销传播
