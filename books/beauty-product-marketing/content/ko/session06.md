@@ -3,6 +3,10 @@ description: 1주차 조사 자료를 근거로 세분시장을 도출하고, �
 ---
 # 6회차 세분화·표적화·포지셔닝
 
+```{tip} 부교재 슬라이드
+이 회차의 부교재 슬라이드(한중 병기)는 [6회차 슬라이드 열기](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-133)에서 볼 수 있다. 전체 덱은 [부교재 슬라이드 전체](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)에 있다.
+```
+
 ## 핵심 개념
 
 ### (1) 세분화 기준

@@ -3,6 +3,10 @@ description: 5 Forces 모형으로 담당 카테고리의 경쟁 강도를 평�
 ---
 # 3회차 산업과 경쟁
 
+```{tip} 부교재 슬라이드
+이 회차의 부교재 슬라이드(한중 병기)는 [3회차 슬라이드 열기](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-57)에서 볼 수 있다. 전체 덱은 [부교재 슬라이드 전체](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)에 있다.
+```
+
 ## 핵심 개념
 
 ### (1) 5 Forces

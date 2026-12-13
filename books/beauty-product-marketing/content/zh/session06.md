@@ -3,6 +3,10 @@ description: 以第一周调研资料为依据得出细分市场，撰写目标�
 ---
 # 第 6 次课 市场细分、目标市场与定位
 
+```{tip} 辅助幻灯片
+本次课的辅助幻灯片（中韩对照）见[打开第 6 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-133)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```
+
 ## 核心概念
 
 ### (1) 细分标准
