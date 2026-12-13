@@ -3,8 +3,8 @@ description: 将购买决策过程与「种草—拔草」路径联系起来理�
 ---
 # 第 4 次课 中国美妆消费者
 
-```{tip} 辅助幻灯片
-本次课的辅助幻灯片（中韩对照）见[打开第 4 次课幻灯片](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk#slide-88)，全部幻灯片见[辅助幻灯片全集](https://claude.ai/artifact/LqrL3rwanf1wQGWRm8XFBk)。
+```{tip} 辅助幻灯片（PDF）
+本次课的辅助幻灯片（中韩对照）可下载[第 4 次课幻灯片 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session04.pdf)，全部幻灯片见[辅助幻灯片全集 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。
 ```
 
 ## 核心概念
