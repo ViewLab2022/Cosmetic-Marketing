@@ -4,7 +4,7 @@ description: 以第一周调研资料为依据得出细分市场，撰写目标�
 # 第 6 次课 市场细分、目标市场与定位
 
 ```{tip} 辅助幻灯片（PDF）
-本次课的辅助幻灯片（中韩对照）可下载[第 6 次课幻灯片 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session06.pdf)，全部幻灯片见[辅助幻灯片全集 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。
+本次课的辅助幻灯片（中韩对照）可下载[第 6 次课幻灯片 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session06.pdf)，全部幻灯片见[辅助幻灯片全集 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。
 ```
 
 ## 核心概念

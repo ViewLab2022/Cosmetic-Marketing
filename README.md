@@ -16,7 +16,7 @@ Markdown 원고를 다국어 정적 웹사이트로 빌드하여 GitHub Pages에
 
 ## 다른 과목 교재 추가 (books/)
 
-`books/<폴더명>/` 에 `site.config.json` 과 `content/<언어>/` 원고를 두면 별도 교재로 빌드되어 `https://bonbonjyl2-web.github.io/Cosmetic-Marketing/<폴더명>/` 에 배포된다. 새 폴더를 만들면 `package.json` 의 `build` 스크립트에 `&& BOOK=<폴더명> node src/build.mjs` 를 추가한다.
+`books/<폴더명>/` 에 `site.config.json` 과 `content/<언어>/` 원고를 두면 별도 교재로 빌드되어 `https://viewlab2022.github.io/Cosmetic-Marketing/<폴더명>/` 에 배포된다. 새 폴더를 만들면 `package.json` 의 `build` 스크립트에 `&& BOOK=<폴더명> node src/build.mjs` 를 추가한다.
 
 | 폴더 | 과목 | 주소 |
 | --- | --- | --- |

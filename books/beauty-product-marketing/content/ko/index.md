@@ -1,5 +1,5 @@
 ```{tip} 부교재 슬라이드 (PDF)
-교재와 함께 쓰는 한중 병기 부교재 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)로 내려받을 수 있다. 각 회차 단원 첫머리에 그 회차만 담은 PDF 링크가 있다.
+교재와 함께 쓰는 한중 병기 부교재 슬라이드는 [부교재 슬라이드 전체 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)로 내려받을 수 있다. 각 회차 단원 첫머리에 그 회차만 담은 PDF 링크가 있다.
 ```
 
 ## 이 교재의 사용법

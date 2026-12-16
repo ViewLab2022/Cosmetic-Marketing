@@ -4,7 +4,7 @@ description: 플랫폼별 가격·프로모션 구조를 실측하고, 옴니채
 # 8회차 가격과 유통
 
 ```{tip} 부교재 슬라이드 (PDF)
-이 회차의 부교재 슬라이드(한중 병기)는 [8회차 슬라이드 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session08.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
+이 회차의 부교재 슬라이드(한중 병기)는 [8회차 슬라이드 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session08.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
 ```
 
 ## 핵심 개념
