@@ -4,7 +4,7 @@ description: 1차·2차 자료의 장단점을 비교하고, 연구 질문에 �
 # 5회차 시장조사 방법론과 중간 브리프
 
 ```{tip} 부교재 슬라이드 (PDF)
-이 회차의 부교재 슬라이드(한중 병기)는 [5회차 슬라이드 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session05.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
+이 회차의 부교재 슬라이드(한중 병기)는 [5회차 슬라이드 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session05.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
 ```
 
 ## 핵심 개념

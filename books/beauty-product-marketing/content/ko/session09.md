@@ -4,7 +4,7 @@ description: IMC 관점에서 KOL·KOC·브랜드 계정의 역할을 설계하�
 # 9회차 통합 마케팅 커뮤니케이션
 
 ```{tip} 부교재 슬라이드 (PDF)
-이 회차의 부교재 슬라이드(한중 병기)는 [9회차 슬라이드 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session09.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
+이 회차의 부교재 슬라이드(한중 병기)는 [9회차 슬라이드 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session09.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
 ```
 
 ## 핵심 개념

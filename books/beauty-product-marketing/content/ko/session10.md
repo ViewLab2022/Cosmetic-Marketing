@@ -4,7 +4,7 @@ description: 9회 동안 축적한 근거로 마케팅 플랜을 완성하고, �
 # 10회차 마케팅 플랜 통합과 최종 발표
 
 ```{tip} 부교재 슬라이드 (PDF)
-이 회차의 부교재 슬라이드(한중 병기)는 [10회차 슬라이드 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session10.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
+이 회차의 부교재 슬라이드(한중 병기)는 [10회차 슬라이드 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session10.pdf)로 내려받을 수 있다. 전체 슬라이드는 [부교재 슬라이드 전체 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)에 있다.
 ```
 
 ## 핵심 개념

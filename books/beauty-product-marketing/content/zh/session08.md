@@ -4,7 +4,7 @@ description: 实测各平台的价格与促销结构，评估直播电商在全�
 # 第 8 次课 价格与渠道
 
 ```{tip} 辅助幻灯片（PDF）
-本次课的辅助幻灯片（中韩对照）可下载[第 8 次课幻灯片 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session08.pdf)，全部幻灯片见[辅助幻灯片全集 PDF](https://bonbonjyl2-web.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。
+本次课的辅助幻灯片（中韩对照）可下载[第 8 次课幻灯片 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/session08.pdf)，全部幻灯片见[辅助幻灯片全集 PDF](https://viewlab2022.github.io/Cosmetic-Marketing/beauty-product-marketing/files/slides/full.pdf)。
 ```
 
 ## 核心概念
